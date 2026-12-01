@@ -3,6 +3,8 @@
 Sito personale di Matteo Tundo, costruito con [Astro](https://astro.build) e pubblicato su GitHub Pages.
 A ogni modifica sul ramo `main` il sito si ricompila e si pubblica da solo (in un paio di minuti).
 
+**Sito online:** https://matteotundo.github.io/matteotundo-site/
+
 ## Dove sono i contenuti
 
 | Cosa | File |
