@@ -94,7 +94,7 @@
   end: '2026-04-24'
   label: 22-24 Apr. 2026
   text: Cuoio, for cello and electronics, performed by Elide Sulsenti. Intonal Festival, Malmö (SWE).
-  link: http://lu.se/evenemang/elide-sulsenti-music-sdrauligtundo-performance-cello-headphones-and-speakers-intonal-2026-2
+  link: https://www.lu.se/evenemang/elide-sulsenti-music-sdrauligtundo-performance-cello-headphones-and-speakers-intonal-2026-2
 - date: '2026-04-19'
   label: 19 Apr. 2026
   text: Clinker, for guitar and electronics, performed by Pierpaolo Dinapoli. Festival Digressione, Cagliari (ITA).
@@ -102,7 +102,7 @@
   end: '2026-04-01'
   label: 31 Mar. - 1 Apr. 2026
   text: '"Inudito: Bone Conduction and Multilayer Spatial Perception", participation at Spatial Audio Gathering, Leeds (ENG).'
-  link: https://spatialaudiogathering.github.io/index.html
+  link: https://spatialaudiogathering.org/
 - date: '2026-03-12'
   label: 12 Mar. 2026
   text: Cuoio, for cello and electronics, performed by Elide Sulsenti. Ramificazioni concert series, Lugano (CH).
@@ -110,7 +110,7 @@
 - date: '2026-02-13'
   label: 13 Feb. 2026
   text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Université de Montréal, live@CIRMMT. Montréal (CAN). Music by S. Dimou, C. Panariello, A. Alsina Tarrés.
-  link: https://www.cirmmt.org/en/events/live-cirmmt/13-feb-2026
+  link: https://www.cirmmt.org/en/events/concerts/13-feb-2026
 - date: '2026-02-11'
   label: 11 Feb. 2026
   text: Workshop, h[t] DUO. Université de Montréal. Montréal (CAN).
@@ -144,7 +144,6 @@
 - date: '2025-07-04'
   label: 04 July 2025
   text: Cyanotype (audiovisual) in collaboration with Pietro Dossena. Festival ArteScienza, Roma (ITA).
-  link: https://www.artescienza.info/it/programma-it/imago-iii-video-musicali-d-autore.html
 - date: '2025-06-03'
   label: 03 June 2025
   text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. Rotonda di San Lorenzo, Mantova (ITA).
@@ -178,7 +177,6 @@
 - date: '2025-03-22'
   label: 22 Mar. 2025
   text: Diatomee, for narrator and alto saxophone, performed by Enzo Filippetti (alto saxophone). Festival 5 Giornate, Milano (ITA).
-  link: https://www.festival5giornate.it/?page_id=1205
 - date: '2025-03-20'
   label: 20 Mar. 2025
   text: Genesi astratta (acousmatic), Lisboa Incomum, Festival Imersivo 2025. Lisbon (PT).
@@ -221,11 +219,9 @@
 - date: '2024-07-16'
   label: 16 July 2024
   text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. 3rd European Saxophone Congress, Trento (ITA).
-  link: https://www.eursax20.eu/en/
 - date: '2024-07-12'
   label: 12 July 2024
   text: Genesi astratta (acousmatic). Festival ArteScienza, GOETHE-INSTITUT, Rome.
-  link: https://www.artescienza.info/it/programma-it/sospensioni-456.html
 - date: '2024-07-09'
   end: '2024-07-10'
   label: 09-10 July 2024
@@ -233,7 +229,6 @@
 - date: '2024-06-28'
   label: 28 June 2024
   text: Innesti (euphonium and electronics); Germinazioni (euphonium); Clinker (guitar and electronics); Insenature (electric guitar and electronics); Reciso (acousmatic). Performed by Marina Boselli (euphonium), Pierpaolo Dinapoli (guitars). Fabbrica del Vapore, Milano (ITA).
-  link: https://divertimentoensemble.it/eventi/28-giugno-2024-gli-ospiti-di-divertimento-ensemble-alexander-schubert-e-ensemble-neko3/
 - date: '2024-06-21'
   label: 21 June 2024
   text: Reciso (acousmatic), NYCEMF, New York (USA).
@@ -241,25 +236,21 @@
 - date: '2024-05-29'
   label: 29 May 2024
   text: Consumate stille, for clarinet, performed by Riccardo Acciarino, Milano (ITA).
-  link: https://divertimentoensemble.it/eventi/29-maggio-2024-i-solisti-di-divertimento-ensemble-riccardo-acciarino/
 - date: '2024-04-24'
   label: 24 April 2024
   text: Ossido, for ensemble and electronics, performed by Divertimento Ensemble, Milano (ITA).
-  link: https://divertimentoensemble.it/eventi/24-aprile-2024-lezione-di-musica-doggi-e-concerto-protagonista-luis-de-pablo/
 - date: '2024-04-07'
   label: 7 April 2024
   text: Oxyde (acousmatic). Écoutes Périphériques 2.0, Lyon / Vaulx-en-Velin (FRA).
 - date: '2024-03-27'
   label: 27 Mar. 2024
   text: Giardini di risonanza, for ensemble. Performed by Divertimento Ensemble. Fabbrica del Vapore, Milano (ITA).
-  link: https://divertimentoensemble.it/eventi/27-marzo-2024-lezione-di-musica-doggi-e-concerto-protagonista-claude-vivier/
 - date: '2024-03-25'
   label: 25 Mar. 2024
   text: Recording session of Ardesia, for flute, violin, double bass and electronics. With [Ensemble Forma Libera.](https://www.facebook.com/ensembleformalibera/)
 - date: '2024-03-20'
   label: 20 Mar. 2024
   text: Equinoziale, for augmented piano, performed by Maria Grazia Bellocchio. Fabbrica del Vapore, Milano (ITA).
-  link: https://divertimentoensemble.it/eventi/20-marzo-2024-i-soisti-di-divertimento-ensemble-maria-grazia-bellocchio-ed-elio-marchesini/
 - date: '2024-01-30'
   label: 30 Jan. 2024
   text: Acheta, for ukulele, performed by Giovanni Albini. Teatrostudio del LAC, Lugano (CH).
@@ -276,7 +267,6 @@
 - date: '2023-12-03'
   label: 03 Dec. 2023
   text: Acheta, for ukulele, performed by Giovanni Albini. Almo Collegio Borromeo, Pavia (ITA).
-  link: https://www.collegioborromeo.it/it/giovanni-albini-in-concerto2023/
 - date: '2023-12-02'
   label: 02 Dec. 2023
   text: Acheta, for ukulele, performed by Giovanni Albini. Modena (ITA).
@@ -286,7 +276,6 @@
 - date: '2023-10-05'
   label: 05 Oct. 2023
   text: Agenor Linea, for ensemble, performed by Ensemble '900. Auditorium Parco della Musica, Roma (ITA).
-  link: https://santacecilia.it/concerto/concerto-di-diploma-composizione-2/?replica=1004
 - date: '2023-10-05'
   label: 05 Oct. 2023
   text: Reciso (acousmatic). MUSLAB, Museo Antropológico y de Arte Contemporáneo, Guayaquil (ECU).
@@ -295,7 +284,6 @@
   end: '2023-09-24'
   label: 22-24 Sept. 2023
   text: Inudito (installation project). Museo degli strumenti musicali, Auditorium Parco della Musica, Roma (ITA).
-  link: https://santacecilia.it/concerto/inudito-installazione-sonora/?replica=1011
 - date: '2023-06-16'
   label: 16 June 2023
   text: 'Genesi astratta (acousmatic). Espaces Multiples #5, Grenoble (FRA).'
@@ -313,7 +301,6 @@
 - date: '2023-03-20'
   label: 20 Mar. 2023
   text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. Project "Dante 22 - Purgatorio" by Edizioni Sconfinarte. Festival 5 Giornate, Milano (ITA).
-  link: http://www.festival5giornate.it/?page_id=460
 - date: '2023-02-19'
   label: 19 Feb. 2023
   text: Piccole reminiscenze sepolte, for flute, clarinet, violin and cello, performed by Ensemble Contemporaneo Piseri. Fondazione Luigi Piseri, Brugherio (ITA).
