@@ -1,0 +1,12 @@
+---
+import Base from "../layouts/Base.astro";
+import { recordings } from "../lib/site.js";
+---
+<Base title="Recordings | Matteo Tundo" active="recordings">
+  <div class="head"><h1 class="pt">[ Recordings ]</h1></div>
+  {recordings.map((r) => (
+    <section class="yb"><div class="big">{r.year}</div><div>
+      {r.items.map((it) => <div class="rec"><a href={it.link}>{it.text}</a></div>)}
+    </div></section>
+  ))}
+</Base>

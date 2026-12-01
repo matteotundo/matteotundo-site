@@ -1,0 +1,75 @@
+---
+import Base from "../layouts/Base.astro";
+import { EMAIL } from "../lib/site.js";
+---
+<Base home>
+  <svg slot="before" class="geo" aria-hidden="true"></svg>
+  <section class="home"><div class="id">
+    <p class="name">MATTEO TUNDO</p>
+    <p class="tag">[ composition _ sound _ space ]</p>
+    <p class="contact">contact: <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+  </div></section>
+</Base>
+
+<script>
+  // A few hairlines that divide the page, never crossing text. A new geometry at every visit.
+  const geo = document.querySelector(".geo");
+  const seed = Math.floor(Math.random() * 1e9);
+  const rng = (s) => () => { s |= 0; s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const cross = (a, b, c, d) => {
+    const r = [b[0] - a[0], b[1] - a[1]], s = [d[0] - c[0], d[1] - c[1]], den = r[0] * s[1] - r[1] * s[0];
+    if (Math.abs(den) < 1e-9) return false;
+    const t = ((c[0] - a[0]) * s[1] - (c[1] - a[1]) * s[0]) / den, u = ((c[0] - a[0]) * r[1] - (c[1] - a[1]) * r[0]) / den;
+    return t >= 0 && t <= 1 && u >= 0 && u <= 1;
+  };
+  const hitsBox = (a, b, x) => {
+    const inside = (p) => p[0] > x.l && p[0] < x.r && p[1] > x.t && p[1] < x.b;
+    if (inside(a) || inside(b)) return true;
+    const c = [[x.l, x.t], [x.r, x.t], [x.r, x.b], [x.l, x.b]];
+    return c.some((p, i) => cross(a, b, p, c[(i + 1) % 4]));
+  };
+  const rayHit = (o, d, p, q) => {
+    const s = [q[0] - p[0], q[1] - p[1]], den = d[0] * s[1] - d[1] * s[0];
+    if (Math.abs(den) < 1e-9) return null;
+    const t = ((p[0] - o[0]) * s[1] - (p[1] - o[1]) * s[0]) / den, u = ((p[0] - o[0]) * d[1] - (p[1] - o[1]) * d[0]) / den;
+    return t > 0 && u >= 0 && u <= 1 ? t : null;
+  };
+  function draw(animate) {
+    geo.style.height = "0px";
+    const W = document.documentElement.clientWidth, H = document.documentElement.scrollHeight, R = rng(seed), pad = 22;
+    geo.style.height = H + "px";
+    geo.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    const boxes = [...document.querySelectorAll("nav a, .id, footer small, .social a")].map((e) => {
+      const r = e.getBoundingClientRect(), y = scrollY;
+      return { l: r.left - pad, r: r.right + pad, t: r.top + y - pad, b: r.bottom + y + pad };
+    });
+    const edge = (e, t) => [[t * W, 0], [W, t * H], [t * W, H], [0, t * H]][e];
+    const free = (a, b) => Math.hypot(b[0] - a[0], b[1] - a[1]) > 80 && !boxes.some((x) => hitsBox(a, b, x));
+    const segs = [];
+    const nFull = 2 + Math.floor(R() * 2);
+    for (let i = 0; i < 600 && segs.length < nFull; i++) {
+      const e1 = Math.floor(R() * 4), e2 = (e1 + 1 + Math.floor(R() * 3)) % 4;
+      const a = edge(e1, 0.06 + R() * 0.88), b = edge(e2, 0.06 + R() * 0.88);
+      if (free(a, b)) segs.push([a, b]);
+    }
+    const nT = 2 + Math.floor(R() * 3);
+    for (let i = 0, made = 0; i < 600 && made < nT && segs.length; i++) {
+      const e = Math.floor(R() * 4), a = edge(e, 0.06 + R() * 0.88);
+      const ang = [Math.PI / 2, Math.PI, -Math.PI / 2, 0][e] + (R() - 0.5) * 1.5, d = [Math.cos(ang), Math.sin(ang)];
+      let best = null;
+      for (const [p, q] of segs) { const t = rayHit(a, d, p, q); if (t && t > 60 && (best === null || t < best)) best = t; }
+      if (best === null) continue;
+      const b = [a[0] + d[0] * best, a[1] + d[1] * best];
+      if (free(a, b)) { segs.push([a, b]); made++; }
+    }
+    const acc = Math.floor(R() * segs.length);
+    geo.innerHTML = segs.map(([a, b], i) => {
+      const len = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]));
+      const st = animate ? `--len:${len};--dl:${(i * 0.18).toFixed(2)}s` : "stroke-dasharray:none;animation:none";
+      return `<line class="${i === acc ? "a" : ""}" x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}" style="${st}"/>`;
+    }).join("");
+  }
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => draw(true));
+  let rt;
+  addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => draw(false), 150); });
+</script>

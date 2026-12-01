@@ -1,0 +1,45 @@
+---
+import "../styles/site.css";
+import { url } from "../lib/site.js";
+const { title = "Matteo Tundo | composer", active = "", home = false } = Astro.props;
+const nav = [
+  ["About", "/biography", "about"],
+  ["Agenda", "/agenda", "agenda"],
+  ["Catalogue", "/catalogue", "catalogue"],
+  ["Recordings", "/recordings", "recordings"],
+  ["Scores", "/scores", "scores"],
+];
+const social = [
+  ["Instagram", "https://www.instagram.com/matteotundo/"],
+  ["Facebook", "https://www.facebook.com/matteo.tundo"],
+  ["YouTube", "https://www.youtube.com/channel/UCyBtrLr0CPprDQgd171z6dA"],
+  ["SoundCloud", "https://soundcloud.com/matteo-tundo"],
+  ["Spotify", "https://open.spotify.com/intl-it/artist/23YdSg3E3s7P02mqeIG9L0"],
+];
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content="Matteo Tundo is a music composer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400&family=IBM+Plex+Sans:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+<body class={home ? "is-home" : ""}>
+  <slot name="before" />
+  <header>
+    <a class="logo" href={url("/")}>MATTEO TUNDO</a>
+    <nav aria-label="Main">
+      {nav.map(([label, href, key]) => <a href={url(href)} class={active === key ? "on" : ""}>{label}</a>)}
+    </nav>
+  </header>
+  <main id="view"><slot /></main>
+  <footer>
+    <small>℗ 2025 Matteo Tundo</small>
+    <div class="social">{social.map(([l, h]) => <a href={h}>{l}</a>)}</div>
+  </footer>
+</body>
+</html>

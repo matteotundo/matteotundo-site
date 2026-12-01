@@ -1,0 +1,90 @@
+---
+import Base from "../layouts/Base.astro";
+import { agenda, md, esc, weight } from "../lib/site.js";
+
+const sorted = [...agenda].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.i - b.i));
+const years = [...new Set(sorted.map((e) => e.date.slice(0, 4)))];
+const firstY = sorted[sorted.length - 1].date.slice(0, 4), lastY = sorted[0].date.slice(0, 4);
+const body = (e) => (e.link ? `<a href="${esc(e.link)}">${md(e.text)}</a>` : md(e.text));
+---
+<Base title="Agenda | Matteo Tundo" active="agenda">
+  <div class="head"><h1 class="pt">[ Agenda ]</h1></div>
+  <div class="fig" id="fig"><svg class="score" id="score" aria-label={`All dates on a time line, ${agenda.length} marks`}></svg></div>
+  <p class="cap" id="cap" data-idle={`${agenda.length} dates, ${firstY} – ${lastY}`}>{agenda.length} dates, {firstY} – {lastY}</p>
+  {years.map((y) => (
+    <section class="yb"><div class="big">{y}</div><div>
+      {sorted.filter((e) => e.date.startsWith(y)).map((e) => (
+        <div class="ag" id={`ev-${e.i}`} data-s={e.date} data-e={e.end || ""} data-w={weight(e.text)}>
+          <time datetime={e.date}>{e.label}</time><p set:html={body(e)} />
+        </div>
+      ))}
+    </div></section>
+  ))}
+</Base>
+
+<script>
+  const pad = (n) => String(n).padStart(2, "0");
+  const t = new Date(), today = `${t.getFullYear()}-${pad(t.getMonth() + 1)}-${pad(t.getDate())}`;
+  const rows = [...document.querySelectorAll(".ag")];
+  const ev = rows.map((r) => ({ r, s: r.dataset.s, e: r.dataset.e, w: +r.dataset.w, label: r.querySelector("time").textContent, text: r.querySelector("p").textContent }));
+  const future = (x) => (x.e || x.s) >= today;
+
+  // future dates in the accent colour, and a "today" line between future and past
+  ev.forEach((x) => x.r.classList.toggle("f", future(x)));
+  const firstPast = ev.find((x) => !future(x));
+  if (firstPast && firstPast !== ev[0]) {
+    const now = document.createElement("div"); now.className = "nowrow"; now.textContent = "today";
+    firstPast.r.before(now);
+  }
+
+  // the time line: one vertical mark per date
+  const svg = document.getElementById("score"), fig = document.getElementById("fig"), cap = document.getElementById("cap");
+  const ms = (s) => Date.parse(s + "T00:00:00Z");
+  function draw() {
+    const W = svg.clientWidth, H = svg.clientHeight, base = H - 26, top = 8;
+    const all = ev.map((x) => ms(x.s)), t0 = Math.min(...all) - 864e5 * 40, t1 = Math.max(...all) + 864e5 * 40;
+    const X = (v) => ((v - t0) / (t1 - t0)) * W;
+    const order = [...ev].sort((a, b) => (a.s < b.s ? -1 : 1)), seen = {};
+    const ticks = order.map((x, k) => {
+      let px = X(ms(x.s)); const key = Math.round(px); seen[key] = (seen[key] || 0) + 1; px += (seen[key] - 1) * 2;
+      const h = (base - top) * x.w;
+      return `<line class="t${future(x) ? " f" : ""}" data-i="${ev.indexOf(x)}" x1="${px.toFixed(1)}" y1="${base}" x2="${px.toFixed(1)}" y2="${(base - h).toFixed(1)}" style="--len:${Math.ceil(h)};--dl:${((k / order.length) * 2.2).toFixed(2)}s"/>`;
+    }).join("");
+    let years = "";
+    for (let y = new Date(t0).getUTCFullYear() + 1; y <= new Date(t1).getUTCFullYear(); y++) {
+      if (W < 520 && y % 2) continue;
+      const px = X(Date.UTC(y, 0, 1));
+      years += `<line class="base" x1="${px}" y1="${base}" x2="${px}" y2="${base + 5}"/><text x="${px + 3}" y="${base + 18}">${y}</text>`;
+    }
+    const nx = X(ms(today));
+    svg.innerHTML = `<line class="base" x1="0" y1="${base}" x2="${W}" y2="${base}"/>${years}<line class="now" x1="${nx}" y1="${top - 6}" x2="${nx}" y2="${base}"/>${ticks}`;
+  }
+  new ResizeObserver(draw).observe(fig);
+
+  let cur = null;
+  const pick = (e) => {
+    const x = e.clientX - svg.getBoundingClientRect().left;
+    let best = null, bd = 14;
+    svg.querySelectorAll(".t").forEach((l) => { const d = Math.abs(+l.getAttribute("x1") - x); if (d < bd) { bd = d; best = l; } });
+    return best;
+  };
+  const show = (l) => {
+    if (cur) cur.classList.remove("on");
+    cur = l;
+    if (!l) { cap.textContent = cap.dataset.idle; return; }
+    l.classList.add("on");
+    const x = ev[+l.dataset.i];
+    cap.innerHTML = "";
+    const tm = document.createElement("time"); tm.textContent = x.label;
+    cap.append(tm, document.createTextNode(x.text));
+  };
+  fig.addEventListener("pointermove", (e) => show(pick(e)));
+  fig.addEventListener("pointerleave", () => show(null));
+  fig.addEventListener("click", (e) => {
+    const l = cur || pick(e); if (!l) return;
+    show(l);
+    const row = ev[+l.dataset.i].r;
+    row.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    row.classList.add("flash"); setTimeout(() => row.classList.remove("flash"), 1600);
+  });
+</script>

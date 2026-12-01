@@ -1,0 +1,437 @@
+# Agenda: una voce per data. 'date' (e 'end' per più giorni) servono per ordinare e per la linea del tempo;
+# 'label' è la data come appare sul sito. 'link' rende cliccabile tutto il testo.
+- date: '2027-06-12'
+  label: 12 June 2027
+  text: Resine, for piano, MIDI keyboard, electronics and distributed sound system, performed by Mrika Sefa. Graz (AT).
+- date: '2027-04-02'
+  label: 2 Apr. 2027
+  text: Resine, for piano, MIDI keyboard, electronics and distributed sound system, performed by Mrika Sefa. Ourém (PT).
+- date: '2026-12-04'
+  label: 4 Dec. 2026
+  text: Grit and Insenature, for electric guitar and electronics, performed by Pierpaolo Dinapoli. Spazio Tadini, Milan (ITA).
+- date: '2026-11-26'
+  label: 26 Nov. 2026
+  text: øyeblikk (acousmatic). MUSLAB - International Electroacoustic Music Exhibition, Manta (ECU).
+- date: '2026-11-21'
+  label: 21 Nov. 2026
+  text: '"Hybrid Spatial Audio with Bone Conduction: A Framework for Multilayer Perception", participation at I3DA 2026, International Conference on Immersive and 3D Audio.'
+  link: https://www.i3da2026.org/
+- date: '2026-11-15'
+  label: 15 Nov. 2026
+  text: Cyanotype (audiovisual) in collaboration with Pietro Dossena. Signal to Noise 5.0, Pergine Valsugana (ITA).
+- date: '2026-10-30'
+  label: 30 Oct. 2026
+  text: Insenature, for electric guitar and electronics, performed by Nuno Marques Pinto, Festival CROMA, Lisbon (PT).
+- date: '2026-10-25'
+  label: 25 Oct. 2026
+  text: Cuoio, for cello and electronics, performed by Elide Sulsenti. GAMO, Firenze (ITA).
+- date: '2026-10-23'
+  label: 23 Oct. 2026
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Casa del Suono, Parma (ITA).
+- date: '2026-10-20'
+  label: 20 Oct. 2026
+  text: Spazio inclinato (for alto sax and electronics). ICSC 2026 (International Csound Conference), Trapani (ITA).
+- date: '2026-10-20'
+  label: 20 Oct. 2026
+  text: Genesi astratta (acousmatic). ICSC 2026 (International Csound Conference), Trapani (ITA).
+- date: '2026-10-15'
+  label: 15 Oct. 2026
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli. CIM (Colloquio di Informatica Musicale), L'Aquila (ITA). Music by C. Panariello.
+- date: '2026-10-15'
+  label: 15 Oct. 2026
+  text: Cuoio, for cello and electronics, performed by Elide Sulsenti. CIM (Colloquio di Informatica Musicale), L'Aquila (ITA).
+- date: '2026-10-14'
+  label: 14 Oct. 2026
+  text: '"Perceptual Bifurcation and Hybrid Spatialisation in Works for Instruments and Electronics", participation at CIM (Colloquio di Informatica Musicale), L''Aquila (ITA) with Elide Sulsenti.'
+- date: '2026-10-11'
+  label: 11 Oct. 2026
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Knut Knaus auditorium, Bergen (NOR). Music by D. Antúnez Rodríguez, M. V. Agresti, N. Andreuccetti, D. Fantechi, S. Dimou.
+- date: '2026-10-09'
+  label: 9 Oct. 2026
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Cafe Sanaa, Bergen (NOR). Music by M. V. Agresti, M. Tundo, D. Vulpiani.
+- date: '2026-10-04'
+  end: '2026-10-11'
+  label: 4-11 Oct. 2026
+  text: Residency, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Grieg Academy, Bergen (NOR).
+- date: '2026-10-01'
+  label: 01 Oct. 2026
+  text: Cyanotype (audiovisual) in collaboration with Pietro Dossena. Paysages | Composés festival, Grenoble (FRA).
+- date: '2026-09-26'
+  label: 26 Sept. 2026
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, ArteScienza Festival, Rome (ITA). Music by C. Panariello, D. Antúnez Rodríguez, M. V. Agresti, D. Vulpiani, N. Andreuccetti, S. Dimou.
+- date: '2026-09-09'
+  label: 9 Sept. 2026
+  text: Clinker, for guitar and electronics, performed by Pierpaolo Dinapoli. Sonoscopia, Porto (PT).
+- date: '2026-08-23'
+  label: 23 August 2026
+  text: Cyanotype (audiovisual) in collaboration with Pietro Dossena. Parco del Ticinello, Milano (ITA).
+- date: '2026-06-27'
+  label: 27 June 2026
+  text: Lamiere, for ensemble and electronics, performed by Concrète [Lab] Ensemble. Teatro Municipal de Ourém, Ourém (PT).
+- date: '2026-06-26'
+  label: 26 June 2026
+  text: Lecture at Ourearte - Escola de Música e Artes de Ourém (PT).
+- date: '2026-06-13'
+  label: 13 June 2026
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Conservatorio di Milano. Milano (ITA). Music by C. Panariello, D. Antúnez Rodríguez.
+- date: '2026-06-05'
+  end: '2026-06-07'
+  label: 5-7 June 2026
+  text: Recording of the new CD of h[t] DUO, music by N. Andreuccetti, J. T. Maldonado, M. V. Agresti, D. Vulpiani, D. Fantechi. Lumi Edizioni Musicali. Rome (ITA).
+- date: '2026-06-06'
+  label: 6 June 2026
+  text: øyeblikk (acousmatic). Sound in space, BEMS - Bilkent Electroacoustic Music Summit, Ankara (TUR).
+- date: '2026-05-09'
+  label: 9 May 2026
+  text: øyeblikk (acousmatic). Marginale, Napoli (ITA).
+- date: '2026-05-07'
+  label: 7 May 2026
+  text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. Colegiul Național de Artă "Octav Băncilă", Iași (ROM).
+- date: '2026-04-23'
+  label: 23 Apr. 2026
+  text: Lecture on Cuoio, for cello and electronics, Inter Arts Center, Malmö (SWE).
+- date: '2026-04-22'
+  end: '2026-04-24'
+  label: 22-24 Apr. 2026
+  text: Cuoio, for cello and electronics, performed by Elide Sulsenti. Intonal Festival, Malmö (SWE).
+  link: http://lu.se/evenemang/elide-sulsenti-music-sdrauligtundo-performance-cello-headphones-and-speakers-intonal-2026-2
+- date: '2026-04-19'
+  label: 19 Apr. 2026
+  text: Clinker, for guitar and electronics, performed by Pierpaolo Dinapoli. Festival Digressione, Cagliari (ITA).
+- date: '2026-03-31'
+  end: '2026-04-01'
+  label: 31 Mar. - 1 Apr. 2026
+  text: '"Inudito: Bone Conduction and Multilayer Spatial Perception", participation at Spatial Audio Gathering, Leeds (ENG).'
+  link: https://spatialaudiogathering.github.io/index.html
+- date: '2026-03-12'
+  label: 12 Mar. 2026
+  text: Cuoio, for cello and electronics, performed by Elide Sulsenti. Ramificazioni concert series, Lugano (CH).
+  link: https://www.instagram.com/p/DQ7BIjKiHOn/
+- date: '2026-02-13'
+  label: 13 Feb. 2026
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Université de Montréal, live@CIRMMT. Montréal (CAN). Music by S. Dimou, C. Panariello, A. Alsina Tarrés.
+  link: https://www.cirmmt.org/en/events/live-cirmmt/13-feb-2026
+- date: '2026-02-11'
+  label: 11 Feb. 2026
+  text: Workshop, h[t] DUO. Université de Montréal. Montréal (CAN).
+- date: '2025-12-21'
+  label: 21 Dec. 2025
+  text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. SLAP Spazio Lambrate Arti Performative, Milano (ITA).
+- date: '2025-11-21'
+  label: 21 Nov. 2025
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Alte Schmiede. Wien (AT). Music by P. Ablinger, N. Andreuccetti, D. Fantechi, A. Lázaro, M. Tundo, D. Vulpiani.
+- date: '2025-11-08'
+  label: 08 Nov. 2025
+  text: Cyanotype (audiovisual) in collaboration with Pietro Dossena. Sound/Image Festival, Greenwich University, London (ENG).
+- date: '2025-11-02'
+  label: 02 Nov. 2025
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli. Echotopia Festival, Solofra (ITA). Music by M.V. Agresti, N. Andreuccetti, D. Fantechi, M. Tundo, D. Vulpiani.
+- date: '2025-10-20'
+  label: 20 Oct. 2025
+  text: Cyanotype (audiovisual) in collaboration with Pietro Dossena. URTIcanti 2025, International Music Film & Video Festival, Bari (ITA).
+  link: https://www.urticanti.com/
+- date: '2025-10-01'
+  label: 01 Oct. 2025
+  text: Cyanotype (audiovisual) in collaboration with Pietro Dossena. MA/IN Festival, Matera (ITA).
+  link: https://www.mainfest.it/calendar/v_oom01/
+- date: '2025-09-28'
+  label: 28 Sept. 2025
+  text: Cuoio, for cello and electronics, performed by Michele Marco Rossi. MA/IN Festival, Lecce (ITA).
+  link: https://www.mainfest.it/calendar/main25_rossi_messier/
+- date: '2025-09-14'
+  label: 14 Sept. 2025
+  text: Innesti, for euphonium and electronics, performed by Marina Boselli. Quois Festival. Torino (ITA).
+- date: '2025-07-04'
+  label: 04 July 2025
+  text: Cyanotype (audiovisual) in collaboration with Pietro Dossena. Festival ArteScienza, Roma (ITA).
+  link: https://www.artescienza.info/it/programma-it/imago-iii-video-musicali-d-autore.html
+- date: '2025-06-03'
+  label: 03 June 2025
+  text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. Rotonda di San Lorenzo, Mantova (ITA).
+- date: '2025-05-23'
+  label: 23 May 2025
+  text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. Festival MAGO SAX 25, Anversa (BE).
+- date: '2025-05-11'
+  label: 11 May 2025
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Modena Contemporanea. Modena (ITA). Music by N. Andreuccetti, M.V. Agresti, D. Fantechi, D. Vulpiani, M. Tundo.
+  link: https://ensembleformalibera.it/modena-contemporanea-festival/
+- date: '2025-05-02'
+  label: 02 May 2025
+  text: Germinazioni, for euphonium, performed by Marina Boselli. Como Contemporary Festival. Como (ITA).
+  link: https://www.polifonie.it/2025/04/16/como-contemporary-festival-2025/
+- date: '2025-04-27'
+  label: 27 April 2025
+  text: Concert with Azione Improvvisa (live electronics performer), Signal to noise 4.0. Pergine (ITA). Music by M. Azzan, M. Lanza, A. Valle.
+- date: '2025-04-26'
+  label: 26 April 2025
+  text: Innesti, for euphonium and electronics and Germinazioni, for euphonium, performed by Marina Boselli. Signal to noise 4.0. Pergine (ITA).
+- date: '2025-04-26'
+  label: 26 April 2025
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Signal to noise 4.0. Pergine (ITA). Music by N. Andreuccetti, D. Fantechi, M. Tundo, D. Vulpiani.
+- date: '2025-04-14'
+  label: 14 April 2025
+  text: Germinazioni, for euphonium, performed by Marina Boselli. Associazione Lavine, Novara (ITA).
+- date: '2025-04-13'
+  label: 13 April 2025
+  text: Germinazioni, for euphonium, performed by Marina Boselli. Deutsche Euphoniumtage, Plochingen (GER).
+  link: https://www.musikzentrum-bw.de/kurse-seminare/programm-der-blaeserakademie/3-deutsche-euphoniumtage
+- date: '2025-03-22'
+  label: 22 Mar. 2025
+  text: Diatomee, for narrator and alto saxophone, performed by Enzo Filippetti (alto saxophone). Festival 5 Giornate, Milano (ITA).
+  link: https://www.festival5giornate.it/?page_id=1205
+- date: '2025-03-20'
+  label: 20 Mar. 2025
+  text: Genesi astratta (acousmatic), Lisboa Incomum, Festival Imersivo 2025. Lisbon (PT).
+  link: https://www.lisboaincomum.pt/2025/02/festival-imersivo-2025.html
+- date: '2025-02-01'
+  label: 01 Feb. 2025
+  text: Clinker, for guitar and electronics, performed by Pierpaolo Dinapoli. Sonoscopia, Porto (PT).
+- date: '2025-01-29'
+  label: 29 Jan. 2025
+  text: Cyanotype (audiovisual) in collaboration with [Pietro Dossena](https://pietrodossena.com/). Fabbrica del Vapore, Milano (ITA).
+- date: '2025-01-19'
+  label: 19 Jan. 2025
+  text: Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Altri Suoni, Genova (ITA).
+- date: '2024-12-15'
+  label: 15 Dec. 2024
+  text: Clinker, for guitar and electronics and Grit, for electric guitar and electronics, performed by Pierpaolo Dinapoli, Out of the Ordinary, Konstanz (GER).
+- date: '2024-12-13'
+  label: 13 Dec. 2024
+  text: Vitreo (acousmatic), live spatialization by Davide Broggini, Electro Acoustic Room, Lugano (CH).
+  link: https://www.luganolac.ch/it/lac/programma/evento~lac~24-25~s~mc~2024-12-13-EAR-Diffusioni~.html
+- date: '2024-11-17'
+  label: 17 Nov. 2024
+  text: Masterclass + Concert, h[t] DUO, guitar and live electronics with Pierpaolo Dinapoli, Fondazione Piseri, Brugherio (ITA).
+  link: http://www.fondazionepiseri.it/images/pdf/info_Dinapoli_Tundo.pdf
+- date: '2024-11-15'
+  label: 15 Nov. 2024
+  text: Concert with Ensemble Theia (sound direction), Salerno (ITA).
+  link: https://www.facebook.com/photo?fbid=122175167168120403&set=a.122097713462120403
+- date: '2024-11-07'
+  label: 07 Nov. 2024
+  text: Genesi astratta (acousmatic). Sound/Image Festival, Greenwich University, London (ENG).
+- date: '2024-10-30'
+  label: 30 Oct. 2024
+  text: Diatomee, for narrator and alto saxophone, performed by Enzo Filippetti (alto saxophone) and Stefano Poeta (narrator). Festival Nuova Consonanza, Auditorium Parco della Musica Ennio Morricone – Teatro Studio Gianni Borgna, Roma (ITA).
+  link: https://www.nuovaconsonanza.it/agenda-2030.html
+- date: '2024-07-31'
+  label: 31 July 2024
+  text: Lamiere, for ensemble and electronics, performed by Concrète [Lab] Ensemble, Lisbon (PT).
+  link: https://www.misomusic.me/concertslist/20240731
+- date: '2024-07-16'
+  label: 16 July 2024
+  text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. 3rd European Saxophone Congress, Trento (ITA).
+  link: https://www.eursax20.eu/en/
+- date: '2024-07-12'
+  label: 12 July 2024
+  text: Genesi astratta (acousmatic). Festival ArteScienza, GOETHE-INSTITUT, Rome.
+  link: https://www.artescienza.info/it/programma-it/sospensioni-456.html
+- date: '2024-07-09'
+  end: '2024-07-10'
+  label: 09-10 July 2024
+  text: Recording session with [Pierpaolo Dinapoli](https://www.pierpaolodinapoli.com/). Works for guitar and electronics.
+- date: '2024-06-28'
+  label: 28 June 2024
+  text: Innesti (euphonium and electronics); Germinazioni (euphonium); Clinker (guitar and electronics); Insenature (electric guitar and electronics); Reciso (acousmatic). Performed by Marina Boselli (euphonium), Pierpaolo Dinapoli (guitars). Fabbrica del Vapore, Milano (ITA).
+  link: https://divertimentoensemble.it/eventi/28-giugno-2024-gli-ospiti-di-divertimento-ensemble-alexander-schubert-e-ensemble-neko3/
+- date: '2024-06-21'
+  label: 21 June 2024
+  text: Reciso (acousmatic), NYCEMF, New York (USA).
+  link: https://nycemf.org/2024-preliminary-concert-schedule/
+- date: '2024-05-29'
+  label: 29 May 2024
+  text: Consumate stille, for clarinet, performed by Riccardo Acciarino, Milano (ITA).
+  link: https://divertimentoensemble.it/eventi/29-maggio-2024-i-solisti-di-divertimento-ensemble-riccardo-acciarino/
+- date: '2024-04-24'
+  label: 24 April 2024
+  text: Ossido, for ensemble and electronics, performed by Divertimento Ensemble, Milano (ITA).
+  link: https://divertimentoensemble.it/eventi/24-aprile-2024-lezione-di-musica-doggi-e-concerto-protagonista-luis-de-pablo/
+- date: '2024-04-07'
+  label: 7 April 2024
+  text: Oxyde (acousmatic). Écoutes Périphériques 2.0, Lyon / Vaulx-en-Velin (FRA).
+- date: '2024-03-27'
+  label: 27 Mar. 2024
+  text: Giardini di risonanza, for ensemble. Performed by Divertimento Ensemble. Fabbrica del Vapore, Milano (ITA).
+  link: https://divertimentoensemble.it/eventi/27-marzo-2024-lezione-di-musica-doggi-e-concerto-protagonista-claude-vivier/
+- date: '2024-03-25'
+  label: 25 Mar. 2024
+  text: Recording session of Ardesia, for flute, violin, double bass and electronics. With [Ensemble Forma Libera.](https://www.facebook.com/ensembleformalibera/)
+- date: '2024-03-20'
+  label: 20 Mar. 2024
+  text: Equinoziale, for augmented piano, performed by Maria Grazia Bellocchio. Fabbrica del Vapore, Milano (ITA).
+  link: https://divertimentoensemble.it/eventi/20-marzo-2024-i-soisti-di-divertimento-ensemble-maria-grazia-bellocchio-ed-elio-marchesini/
+- date: '2024-01-30'
+  label: 30 Jan. 2024
+  text: Acheta, for ukulele, performed by Giovanni Albini. Teatrostudio del LAC, Lugano (CH).
+  link: https://www.luganomusica.ch/luganomusica/programma2/evento~23-24~30.1.24-Early-Night-Modern-Pappagalli-verdi~.html
+- date: '2024-01-27'
+  label: 27 Jan. 2024
+  text: Phenotypes (electroacoustic performance). Signal to noise 3.0. Pergine (ITA).
+- date: '2024-01-24'
+  label: 24 Jan. 2024
+  text: Agenor Linea, for ensemble, performed by Divertimento Ensemble. Fabbrica del Vapore, Milano (ITA).
+- date: '2023-12-08'
+  label: 08 Dec. 2023
+  text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. World Saxophone Congress, Las Palmas de Gran Canaria (ESP).
+- date: '2023-12-03'
+  label: 03 Dec. 2023
+  text: Acheta, for ukulele, performed by Giovanni Albini. Almo Collegio Borromeo, Pavia (ITA).
+  link: https://www.collegioborromeo.it/it/giovanni-albini-in-concerto2023/
+- date: '2023-12-02'
+  label: 02 Dec. 2023
+  text: Acheta, for ukulele, performed by Giovanni Albini. Modena (ITA).
+- date: '2023-10-08'
+  label: 08 Oct. 2023
+  text: Innesti, for euphonium and electronics, performed by Marina Boselli. Conservatorio G. Verdi, Milano (ITA).
+- date: '2023-10-05'
+  label: 05 Oct. 2023
+  text: Agenor Linea, for ensemble, performed by Ensemble '900. Auditorium Parco della Musica, Roma (ITA).
+  link: https://santacecilia.it/concerto/concerto-di-diploma-composizione-2/?replica=1004
+- date: '2023-10-05'
+  label: 05 Oct. 2023
+  text: Reciso (acousmatic). MUSLAB, Museo Antropológico y de Arte Contemporáneo, Guayaquil (ECU).
+  link: https://muslab.org/muslab_2023ing.html
+- date: '2023-09-22'
+  end: '2023-09-24'
+  label: 22-24 Sept. 2023
+  text: Inudito (installation project). Museo degli strumenti musicali, Auditorium Parco della Musica, Roma (ITA).
+  link: https://santacecilia.it/concerto/inudito-installazione-sonora/?replica=1011
+- date: '2023-06-16'
+  label: 16 June 2023
+  text: 'Genesi astratta (acousmatic). Espaces Multiples #5, Grenoble (FRA).'
+- date: '2023-05-10'
+  label: 10 May 2023
+  text: Giardini di risonanza, for ensemble, performed by Concrète [Lab] Ensemble. Festival Música Viva, Lisbon (PT).
+  link: https://www.misomusic.me/musica-viva-2023/20230510
+- date: '2023-05-04'
+  label: 04 May 2023
+  text: Snag, for flute, piano and electronics, Liceo Musicale Carlo Tenca, Milano (ITA).
+- date: '2023-04-29'
+  label: 29 Apr. 2023
+  text: Quisquilia I, for clarinet, performed by Fung Yat Shan, Osage Gallery, Hong Kong (HKG).
+  link: https://www.hongkongnewmusic.org/listeningroom11
+- date: '2023-03-20'
+  label: 20 Mar. 2023
+  text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. Project "Dante 22 - Purgatorio" by Edizioni Sconfinarte. Festival 5 Giornate, Milano (ITA).
+  link: http://www.festival5giornate.it/?page_id=460
+- date: '2023-02-19'
+  label: 19 Feb. 2023
+  text: Piccole reminiscenze sepolte, for flute, clarinet, violin and cello, performed by Ensemble Contemporaneo Piseri. Fondazione Luigi Piseri, Brugherio (ITA).
+- date: '2022-12-29'
+  label: 29 Dec. 2022
+  text: Spazio inclinato, for alto sax and electronics, performed by Riccardo Cavaliere. REF Resilience Festival, Foggia (ITA).
+- date: '2022-12-17'
+  label: 17 Dec. 2022
+  text: Concert with Azione Improvvisa (live electronics performer), Signal to noise 2.0, Pergine (ITA).
+- date: '2022-12-03'
+  label: 03 Dec. 2022
+  text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. Project "Dante 22 - Purgatorio" by Edizioni Sconfinarte. Como (ITA).
+- date: '2022-11-20'
+  label: 20 Nov. 2022
+  text: Spazio inclinato, for alto sax and electronics. Performed by Giovanni De Luca, Finale Premio "V. Bucchi", Roma (ITA).
+- date: '2022-11-04'
+  end: '2022-11-06'
+  label: 4-6 Nov. 2022
+  text: Frantumi (acousmatic). MA/IN Festival, Lecce (ITA).
+- date: '2022-10-23'
+  label: 23 Oct. 2022
+  text: Concert with Azione Improvvisa (live electronics performer), Fondazione Luigi Piseri, Brugherio (ITA).
+- date: '2022-10-26'
+  label: 26 Oct. 2022
+  text: Equinoziale, for augmented piano, performed by Roberta Pandolfi. XXIII Colloquio di Informatica Musicale, Ancona (ITA).
+- date: '2022-10-08'
+  label: 08 Oct. 2022
+  text: Concert with Azione Improvvisa (live electronics performer), Festival Contrasti, Trento (ITA).
+- date: '2022-09-30'
+  label: 30 Sept. 2022
+  text: Concert with Azione Improvvisa (live electronics performer), Festival Le strade del suono, Genova (ITA).
+- date: '2022-09-24'
+  label: 24 Sept. 2022
+  text: Frantumi (acousmatic). Atemporánea Festival, Buenos Aires (ARG).
+- date: '2022-08-03'
+  label: 03 Aug. 2022
+  text: Germinazioni, for euphonium, performed by Marina Boselli, Torino (ITA).
+- date: '2022-07-24'
+  label: 24 July 2022
+  text: Quisquilia I, for clarinet, performed by Felix Martl. Graz (AT).
+- date: '2022-06-28'
+  label: 28 June 2022
+  text: Innesti, for euphonium and electronics, performed by Marina Boselli. Roma (ITA).
+- date: '2022-06-24'
+  label: 24 June 2022
+  text: Spazio inclinato, for alto sax and electronics, performed by Enzo Filippetti. NYCEMF, New York (USA).
+- date: '2022-06-08'
+  label: 08 June 2022
+  text: Simmetrie rifratte, for flute and clarinet, performed by Antonio Troncone and Francesco Filisdeo. Roma (ITA).
+- date: '2022-05-08'
+  label: 08 May 2022
+  text: Attraverso, for percussions, performed by Elio Marchesini. Milano (ITA).
+- date: '2022-04-14'
+  label: 14 Apr. 2022
+  text: Terrario, for 13 instruments, performed by Ensemble del Conservatorio della Svizzera Italiana, Lugano (CH).
+- date: '2021-11-14'
+  label: 14 Nov. 2021
+  text: Equinoziale, for augmented piano, performed by Maria Grazia Bellocchio. Milano (ITA).
+- date: '2021-11-13'
+  label: 13 Nov. 2021
+  text: Insenature, for electric guitar and electronics, performed by Pierpaolo Dinapoli. Milano (ITA).
+- date: '2021-10-16'
+  label: 16 Oct. 2021
+  text: Frantumi (acousmatic). Seoul International Computer Music Festival, Seoul (KOR).
+- date: '2021-10-02'
+  label: 02 Oct. 2021
+  text: Chimera, for flute, bass clarinet, violin and cello, performed by Ensemble Vertixe Sonora. Mixtur Festival, Barcelona (ESP).
+- date: '2021-08-21'
+  label: 21 Aug. 2021
+  text: Consumate stille, for clarinet, performed by Szilard Benes. Impuls Festival, Graz (AT).
+- date: '2021-08-04'
+  label: 04 Aug. 2021
+  text: Mutazioni, for piano, performed by Pierfrancesco Bini. Barletta (ITA).
+- date: '2021-07-11'
+  label: 11 Jul. 2021
+  text: Alveari d'ombra, for ensemble, performed by Concavo&Convesso Ensemble. Matera (ITA).
+- date: '2021-06-26'
+  label: 26 Jun. 2021
+  text: Vermi, for flute, alto sax, piano, percussions and electronics, performed by Ensemble Proxima Centauri. Delian Academy for New Music, Mykonos (GRE).
+- date: '2021-06-15'
+  label: 15 Jun. 2021
+  text: Equinoziale, for augmented piano, performed by Maria Grazia Bellocchio. Milano (ITA).
+- date: '2021-05-16'
+  label: 16 May 2021
+  text: Quisquilia II, for flute, performed by Chiara Picchi. XIII Festival del Ned Ensemble, Desenzano del Garda (ITA).
+- date: '2021-04-30'
+  label: 30 Apr. 2021
+  text: Dalla creta, for soprano, flute, alto sax and percussions, performed by Ensemble del Conservatorio della Svizzera Italiana. Lugano (CH).
+- date: '2021-04-14'
+  label: 14 Apr. 2021
+  text: Acquaforte, for violin and string orchestra, performed by Francesco D'Orazio and Orchestra d'archi Arrigoni. San Vito al Tagliamento (ITA).
+- date: '2021-02-25'
+  label: 25 Feb. 2021
+  text: Vitreo (acousmatic). Tehran International Electronic Music Festival. Tehran (IR).
+- date: '2020-12-18'
+  label: 18 Dec. 2020
+  text: Mutazioni, for piano, performed by Benjamin Kopp. Sydney (AUS).
+- date: '2020-10-23'
+  label: 23 Oct. 2020
+  text: Vitreo (acousmatic). EAR-Electro Acoustic Room. Lugano (CH).
+- date: '2020-07-31'
+  label: 31 Jul. 2020
+  text: Oltre il riverbero delle candele, for string quartet, performed by Quartetto Prometeo. Accademia Chigiana, Siena (ITA).
+- date: '2020-06-24'
+  label: 24 Jun. 2020
+  text: Genesi astratta (acousmatic). SMC Sound and Music Computer Conference 2020. Online.
+- date: '2019-12-13'
+  label: 13 Dec. 2019
+  text: Responsorio, for accordion, performed by Panagiotis Andreoglou. Outhear New Music Week, Larissa (GRE).
+- date: '2019-11-07'
+  label: 07 Nov. 2019
+  text: Genesi astratta (acousmatic). Bernaola Festival, Vitoria-Gasteiz, Álava (ESP).
+- date: '2019-07-20'
+  label: 20 Jul. 2019
+  text: Spazio inclinato, for alto sax and electronics, performed by Michele Bianchini. ilSuono Contemporary Music Week. Città di Castello (ITA).
+- date: '2019-07-17'
+  label: 17 Jul. 2019
+  text: Trasparenza Intersezione, for string trio, performed by Quartetto Ascanio. ilSuono Contemporary Music Week. Città di Castello (ITA).
+- date: '2019-06-28'
+  label: 28 Jun. 2019
+  text: Genesi astratta (acousmatic). Mise-En Music Festival. New York (USA).

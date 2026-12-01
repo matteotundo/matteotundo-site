@@ -1,0 +1,93 @@
+---
+import Base from "../layouts/Base.astro";
+import { catalogueEntries, CATEGORIES, md, esc, titleLink, endYear } from "../lib/site.js";
+
+const entries = catalogueEntries();
+const instrOf = (t) => t.replace(/^[,.]\s*/, "").trim();
+const plain = (t) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+const pub = (w) => (w.publisher ? `<a class="pb" href="${esc(w.publisher.url)}">${esc(w.publisher.name)}</a>` : "");
+const q = (e) => (e.work.title + " " + plain(e.text)).toLowerCase();
+
+// by category
+const groups = CATEGORIES.map((c) => [c, entries.filter((e) => e.category === c)]).filter(([, l]) => l.length);
+
+// chronological, by year of completion
+const dated = entries.map((e, i) => ({ ...e, i, y: endYear(e.year) }));
+const years = [...new Set(dated.filter((e) => e.y).map((e) => e.y))].sort((a, b) => b - a);
+const blocks = [...years.map((y) => [String(y), dated.filter((e) => e.y === y)]), ["—", dated.filter((e) => !e.y)]].filter(([, l]) => l.length);
+---
+<Base title="Catalogue | Matteo Tundo" active="catalogue">
+  <div data-catalogue>
+    <div class="head"><h1 class="pt">[ Catalogue ]</h1>
+      <div class="views">
+        <button data-mode="index" class="on" aria-pressed="true">By category</button>
+        <button data-mode="chrono" aria-pressed="false">Chronological</button>
+      </div>
+    </div>
+    <div class="tools">
+      <div class="filters">
+        {["All", ...groups.map(([c]) => c)].map((c, i) => <button data-f={c} class={i === 0 ? "on" : ""} aria-pressed={i === 0 ? "true" : "false"}>{c}</button>)}
+      </div>
+      <input id="q" type="search" placeholder="Search" aria-label="Search title or instrumentation">
+    </div>
+
+    <div class="catview" data-view="index">
+      {groups.map(([c, list]) => (
+        <section class="grp"><h2>{c}</h2>
+          {list.map((e) => (
+            <div class="row" data-cat={c} data-q={q(e)}>
+              <span class="yr">{e.year || ""}</span>
+              <div><span class="ttl" set:html={titleLink(e.work)} /><span class="in" set:html={md(instrOf(e.text))} /></div>
+              <span class="pcol" set:html={pub(e.work)} />
+            </div>
+          ))}
+        </section>
+      ))}
+    </div>
+
+    <div class="catview" data-view="chrono" hidden style="margin-top:36px">
+      {blocks.map(([label, list]) => (
+        <section class="yb"><div class="big">{label}</div><div>
+          {list.map((e) => (
+            <div class="itc" data-cat={e.category} data-q={q(e)}>
+              <span class="ttl" set:html={titleLink(e.work)} />{e.year && String(e.year).includes("-") && <span class="span"> {e.year}</span>}
+              <span class="in" set:html={md(instrOf(e.text))} />
+              <span class="meta"><span>{e.category}</span><Fragment set:html={pub(e.work)} /></span>
+            </div>
+          ))}
+        </div></section>
+      ))}
+    </div>
+    <p class="empty" hidden></p>
+  </div>
+</Base>
+
+<script>
+  const root = document.querySelector("[data-catalogue]");
+  let mode = "index", filt = "All", q = "";
+  try { mode = localStorage.getItem("cat-mode") || "index"; } catch (e) {}
+  const empty = root.querySelector(".empty");
+  function apply() {
+    root.querySelectorAll("[data-mode]").forEach((b) => { const on = b.dataset.mode === mode; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+    root.querySelectorAll("[data-f]").forEach((b) => { const on = b.dataset.f === filt; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+    let shown = 0;
+    root.querySelectorAll(".catview").forEach((v) => {
+      v.hidden = v.dataset.view !== mode;
+      v.querySelectorAll("[data-cat]").forEach((el) => {
+        el.hidden = !((filt === "All" || el.dataset.cat === filt) && (!q || el.dataset.q.includes(q)));
+        if (!v.hidden && !el.hidden) shown++;
+      });
+      v.querySelectorAll(".grp, .yb").forEach((g) => { g.hidden = !g.querySelector("[data-cat]:not([hidden])"); });
+    });
+    empty.hidden = shown > 0;
+    empty.textContent = `No works match “${q}”.`;
+  }
+  root.addEventListener("click", (e) => {
+    const m = e.target.closest("[data-mode]");
+    if (m) { mode = m.dataset.mode; try { localStorage.setItem("cat-mode", mode); } catch (err) {} apply(); }
+    const f = e.target.closest("[data-f]");
+    if (f) { filt = f.dataset.f; apply(); }
+  });
+  root.querySelector("#q").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); apply(); });
+  apply();
+</script>

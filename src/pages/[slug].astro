@@ -1,0 +1,35 @@
+---
+import Base from "../layouts/Base.astro";
+import { works, md, esc, url, EMAIL } from "../lib/site.js";
+
+export function getStaticPaths() {
+  return works.filter((w) => w.page).map((w) => ({ params: { slug: w.slug }, props: { w } }));
+}
+const { w } = Astro.props;
+const { Content } = w;
+
+let score = "";
+if (w.publisher) score = `Published by <a href="${esc(w.publisher.url)}">${esc(w.publisher.name)}</a>`;
+else if (w.selfPublished)
+  score = `Self-published, on request: <a href="mailto:${EMAIL}?subject=${encodeURIComponent("Score request: " + w.title)}">${EMAIL}</a>
+    <span class="sub">Pay what you want/can. <a href="${url("/scores")}">How it works</a></span>`;
+---
+<Base title={`${w.title} | Matteo Tundo`} active="catalogue">
+  <article class="work">
+    <a class="back" href={url("/catalogue")}>← Catalogue</a>
+    <h1>{w.title}</h1>
+    <p class="instr" set:html={md(w.subtitle)} />
+    <dl class="facts">
+      {w.year && <><dt>year</dt><dd>{w.year}</dd></>}
+      {(w.details || []).map((d) =>
+        d.label
+          ? <><dt>{d.label}</dt><dd class={d.italic ? "tech" : ""} set:html={md(d.text)} /></>
+          : <dd class="line" set:html={md(d.text)} />
+      )}
+      {w.listen && <><dt>listen</dt><dd set:html={w.listen.map((u) => `<a href="${esc(u)}">Spotify</a>`).join(" · ")} /></>}
+      {score && <><dt>score</dt><dd set:html={score} /></>}
+    </dl>
+    {w.hasNotes && <div><p class="lbl">program notes</p><div class="notes"><Content /></div></div>}
+  </article>
+</Base>
+

@@ -1,0 +1,25 @@
+---
+import Base from "../layouts/Base.astro";
+import { works, md, titleLink, endYear, EMAIL, PAYPAL } from "../lib/site.js";
+
+// built from the works: every self-published work, newest first (by year of completion)
+const list = works
+  .filter((w) => w.selfPublished)
+  .map((w) => ({ w, text: (w.catalogue?.[0]?.text) || "", y: endYear(w.year) || 0, o: w.catalogue?.[0]?.order ?? 999 }))
+  .sort((a, b) => b.y - a.y || a.o - b.o);
+---
+<Base title="Scores | Matteo Tundo" active="scores">
+  <div class="head"><h1 class="pt">[ Scores ]</h1></div>
+  <div class="prose">
+    <p>The listed titles are self-published, copyrighted digital full scores. By purchasing the scores, you are directly supporting the composer and his work.</p>
+    <p>For compositions published with a publisher, please contact them directly.</p>
+    <p>Write an email to me (<a href={`mailto:${EMAIL}`}>{EMAIL}</a>) to order the self-published scores.<br>I will send you a link to an online folder with all materials (score as PDF, all audio files and program files, instructions and tech rider).</p>
+    <p>Payment: The payment operates on a "pay what you want/can" model.<br>If you're a large institution, ensemble, or orchestra, I will provide a standard fee quote for the score and parts.<br>If you're a student looking to study the score, or a low-budget student ensemble without financial support, you can access it for free.<br>For all other cases, please contribute according to your financial capacity.</p>
+    <p>You can use the "Donate" button below to make payments.</p>
+  </div>
+  <a class="btn" href={PAYPAL}>Donate</a>
+  <p class="lbl2">Self-published compositions:</p>
+  <ul class="sl">
+    {list.map(({ w, text }) => <li><span class="ttl" set:html={titleLink(w)} /><Fragment set:html={md(text)} /> ({w.year})</li>)}
+  </ul>
+</Base>
