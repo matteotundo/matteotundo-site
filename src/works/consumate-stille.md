@@ -10,8 +10,8 @@ details:
 - label: duration
   text: 6' 40'' ca.
 - label: première
-  text: 21 Aug. 2021, Impuls Festival, Graz (AT), performed by [Szilárd Benes](https://www.schallfeldensemble.com/szilardbenes/).
-- text: dedicated to [Szilárd Benes](https://www.schallfeldensemble.com/szilardbenes/).
+  text: 21 Aug. 2021, Impuls Festival, Graz (AT), performed by Szilárd Benes.
+- text: dedicated to Szilárd Benes.
 catalogue:
 - category: Solo
   text: ', for clarinet.'

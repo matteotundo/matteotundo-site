@@ -4,13 +4,13 @@ year: '2019'
 page: true
 publisher:
   name: Edizioni Sconfinarte
-  url: https://www.sheetmusicplus.com/title/matteo-tundo-mutazioni-es-21-007-digital-sheet-music/22438864
+  url: https://www.sheetmusicplus.com/en/product/matteo-tundo-mutazioni-es-21-007-22438864.html
 subtitle: for piano
 details:
 - label: duration
   text: 6' ca.
 - label: première
-  text: 18 Dec. 2020, Sydney International Composers Concerts 2020 CONTEMPORARY PIANO MUSIC, Sydney (AUS), performed by [Benjamin Kopp](http://www.sydneycontemporaryorchestra.org/index.php/about-us/the-sco-musicians/69-benjamin-kopp-pianist).
+  text: 18 Dec. 2020, Sydney International Composers Concerts 2020 CONTEMPORARY PIANO MUSIC, Sydney (AUS), performed by Benjamin Kopp.
 catalogue:
 - category: Solo
   text: ', for piano.'

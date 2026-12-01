@@ -4,7 +4,7 @@ year: '2021'
 page: true
 publisher:
   name: Edizioni Sconfinarte
-  url: https://www.sheetmusicplus.com/title/matteo-tundo-acquaforte-es-22-007-score-only-digital-sheet-music/22453512
+  url: https://www.sheetmusicplus.com/en/product/matteo-tundo-acquaforte-es-22-007-score-only-22453512.html
 subtitle: for violin and string orchestra
 details:
 - label: duration

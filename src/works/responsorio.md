@@ -4,7 +4,7 @@ year: '2019'
 page: true
 publisher:
   name: Edizioni Sconfinarte
-  url: https://www.sheetmusicplus.com/title/matteo-tundo-responsorio-es-21-008-digital-sheet-music/22438866
+  url: https://www.sheetmusicplus.com/en/product/matteo-tundo-responsorio-es-21-008-22438866.html
 subtitle: for accordion
 details:
 - label: duration

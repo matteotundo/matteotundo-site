@@ -173,14 +173,12 @@
 - date: '2025-04-13'
   label: 13 April 2025
   text: Germinazioni, for euphonium, performed by Marina Boselli. Deutsche Euphoniumtage, Plochingen (GER).
-  link: https://www.musikzentrum-bw.de/kurse-seminare/programm-der-blaeserakademie/3-deutsche-euphoniumtage
 - date: '2025-03-22'
   label: 22 Mar. 2025
   text: Diatomee, for narrator and alto saxophone, performed by Enzo Filippetti (alto saxophone). Festival 5 Giornate, Milano (ITA).
 - date: '2025-03-20'
   label: 20 Mar. 2025
   text: Genesi astratta (acousmatic), Lisboa Incomum, Festival Imersivo 2025. Lisbon (PT).
-  link: https://www.lisboaincomum.pt/2025/02/festival-imersivo-2025.html
 - date: '2025-02-01'
   label: 01 Feb. 2025
   text: Clinker, for guitar and electronics, performed by Pierpaolo Dinapoli. Sonoscopia, Porto (PT).
@@ -204,7 +202,6 @@
 - date: '2024-11-15'
   label: 15 Nov. 2024
   text: Concert with Ensemble Theia (sound direction), Salerno (ITA).
-  link: https://www.facebook.com/photo?fbid=122175167168120403&set=a.122097713462120403
 - date: '2024-11-07'
   label: 07 Nov. 2024
   text: Genesi astratta (acousmatic). Sound/Image Festival, Greenwich University, London (ENG).
@@ -254,7 +251,6 @@
 - date: '2024-01-30'
   label: 30 Jan. 2024
   text: Acheta, for ukulele, performed by Giovanni Albini. Teatrostudio del LAC, Lugano (CH).
-  link: https://www.luganomusica.ch/luganomusica/programma2/evento~23-24~30.1.24-Early-Night-Modern-Pappagalli-verdi~.html
 - date: '2024-01-27'
   label: 27 Jan. 2024
   text: Phenotypes (electroacoustic performance). Signal to noise 3.0. Pergine (ITA).
@@ -297,7 +293,7 @@
 - date: '2023-04-29'
   label: 29 Apr. 2023
   text: Quisquilia I, for clarinet, performed by Fung Yat Shan, Osage Gallery, Hong Kong (HKG).
-  link: https://www.hongkongnewmusic.org/listeningroom11
+  link: https://www.hknme.org/projects/listening-room
 - date: '2023-03-20'
   label: 20 Mar. 2023
   text: Dissolto, for soprano saxophone and alto saxophone, performed by Eccetera Saxophone Duo. Project "Dante 22 - Purgatorio" by Edizioni Sconfinarte. Festival 5 Giornate, Milano (ITA).
