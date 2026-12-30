@@ -38,7 +38,8 @@ const social = [
   </header>
   <main id="view"><slot /></main>
   <footer>
-    <small>℗ 2026 Matteo Tundo</small>
+    <small>℗ <span id="year">{new Date().getFullYear()}</span> Matteo Tundo</small>
+      <script is:inline>document.getElementById("year").textContent = new Date().getFullYear();</script>
     <div class="social">{social.map(([l, h]) => <a href={h}>{l}</a>)}</div>
   </footer>
 </body>
